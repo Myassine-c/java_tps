@@ -14,8 +14,6 @@ public final class Registre extends LinkedList<Employer>
             this.add(new Employe(c,S));
             fichier.close();
         }
-
-
     }
     @Override 
     public boolean add(Employe e)

@@ -61,8 +61,6 @@ public class TD1 {
         int mil = debut+(fin - debut)/2;
         fusiontri(t, aux, debut, mil);
         fusiontri(t, aux, mil, fin);
-
-
         fusion(t, aux, debut, mil, fin);
     }
     public static void main(String[] args) {

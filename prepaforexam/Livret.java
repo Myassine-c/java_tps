@@ -40,6 +40,5 @@ public class Livret {
             s+= this.cont[i].toString()+"\n";
         }
         return s;
-
     }
 }
